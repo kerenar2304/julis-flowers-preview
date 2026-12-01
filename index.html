@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Juli's Flowers &amp; More | זרים ומשלוחי פרחים עוד היום</title>
-<meta name="description" content="זרים, באנצ'ים, סידורי שולחן, עציצים ומתנות בעבודת יד. משלוח פרחים עוד היום בהזמנה עד 14:00, כרטיס ברכה אישי מתנה.">
+<meta name="description" content="זרים, באנצ'ים, סידורי פרחים, עציצים ומתנות בעבודת יד. משלוח פרחים עוד היום בהזמנה עד 18:30, כרטיס ברכה אישי מתנה.">
 <link rel="icon" href="assets/logo-petrol.svg">
 <style>
 @font-face{font-family:Pompei;font-weight:400;font-display:swap;src:url(assets/fonts/PompeiNarrow_FS-Regular.ttf) format("truetype")}
@@ -317,6 +317,10 @@ section.block{padding-block:clamp(calc(70*var(--u)),9vw,calc(130*var(--u)))}
 .biz-list li:hover{background:rgba(232,197,178,.12)}
 .biz-list h3{font-size:calc(22*var(--u));color:#E8C5B2;margin:0 0 calc(8*var(--u))}
 .biz-list p{margin:0;font-size:calc(15*var(--u));opacity:.78;line-height:1.5}
+.punch .holes{display:flex;gap:calc(4*var(--u));margin-top:calc(14*var(--u))}
+.punch .holes i,.punch .holes b{flex:none;width:calc(16*var(--u));height:calc(16*var(--u));border-radius:50%;border:1.5px solid #E8C5B2}
+.punch .holes b{position:relative;background:#E8C5B2}
+.punch .holes b::after{content:"";position:absolute;inset:20%;background:var(--petrol);-webkit-mask:url(assets/leaf.svg) center/contain no-repeat;mask:url(assets/leaf.svg) center/contain no-repeat}
 
 /* ---------- reviews ---------- */
 .rv-wrap{display:flex;justify-content:flex-start;align-items:stretch;gap:calc(25*var(--u))}
@@ -502,6 +506,10 @@ h1,h2,h3{text-wrap:balance}
 .mani .big{font-size:calc(76*var(--u));white-space:nowrap}
 @media (max-width:700px){.mani .big{font-size:var(--fs-h2);white-space:normal}}
 
+.pc-img>a{display:block;width:100%;height:100%}
+.pc h3 a{color:inherit}
+.pc-tag{margin:calc(2*var(--u)) 0 0;font-size:var(--fs-small);color:var(--copper-d);letter-spacing:.02em}
+.pd-tag{margin:calc(6*var(--u)) 0 0;font-size:var(--fs-lead);color:var(--copper-d)}
 </style>
 </head>
 <body>
@@ -509,7 +517,7 @@ h1,h2,h3{text-wrap:balance}
 
 <div class="topbar" aria-label="הודעות">
   <div class="marq" aria-hidden="true" id="marq"></div>
-  <p class="sr">משלוח עוד היום בהזמנה עד 14:00. כרטיס ברכה אישי מתנה. משלוח חינם מעל 250 ש"ח.</p>
+  <p class="sr">משלוח עוד היום בהזמנה עד 18:30. כרטיס ברכה אישי מתנה. משלוחים לרמלה, לוד והסביבה, החל מ-20 ש"ח.</p>
 </div>
 
 <header class="site" id="hdr">
@@ -535,7 +543,7 @@ h1,h2,h3{text-wrap:balance}
           <span class="ln"><span>פרחים לרגעים</span></span>
           <span class="ln"><span>הקטנים <em>והגדולים</em>.</span></span>
         </h1>
-        <p class="lead">זר שנבנה הבוקר, כרטיס ברכה בכתב יד, ושליח עד הדלת.<br>בהזמנה עד&nbsp;14:00, משלוח עוד&nbsp;היום.</p>
+        <p class="lead">זר שנבנה הבוקר, כרטיס ברכה בכתב יד, ושליח עד הדלת.<br>בהזמנה עד&nbsp;18:30, משלוח עוד&nbsp;היום.</p>
         <div class="hx-cta">
           <a class="btn btn-mint" href="#shop">הזמינו עכשיו <span class="ar">←</span></a>
           <a class="btn btn-copper" href="#shop" data-surprise>זר הפתעה החל מ-₪149</a>
@@ -549,29 +557,29 @@ h1,h2,h3{text-wrap:balance}
     <nav class="cats" aria-label="קטגוריות">
       <div class="cats-track" id="catsTrack">
         <div class="cat">
-          <a class="arch" href="#shop" data-filter="bouquet" tabindex="-1" aria-hidden="true"><img src="assets/cat/flowers.webp" alt=""></a>
-          <a class="cat-t" href="#shop" data-filter="bouquet">פרחים <i>←</i></a>
-          <p class="subs"><a href="#shop" data-filter="bouquet">זרים</a> · <a href="#shop" data-filter="bunch">באנצ'ים</a> · <a href="#shop" data-filter="table">סידורי שולחן</a> · <a href="#premium">פרימיום</a></p>
+          <a class="arch" href="category.html?cat=flowers" tabindex="-1" aria-hidden="true"><img src="assets/cat/flowers.webp" alt=""></a>
+          <a class="cat-t" href="category.html?cat=flowers">פרחים <i>←</i></a>
+          <p class="subs"><a href="category.html?cat=flowers&amp;sub=זרים">זרים</a> · <a href="category.html?cat=flowers&amp;sub=באנצ’ים">באנצ'ים</a> · <a href="category.html?cat=flowers&amp;sub=סידורי פרחים">סידורי פרחים</a><br><a href="#premium">פרימיום</a></p>
         </div>
         <div class="cat">
-          <a class="arch" href="#shop" data-filter="plant" tabindex="-1" aria-hidden="true"><img src="assets/cat/plants.webp" alt=""></a>
-          <a class="cat-t" href="#shop" data-filter="plant">צמחים וכלים <i>←</i></a>
-          <p class="subs"><a href="#shop" data-filter="plant">עציצים</a> · <a href="#addons">כלים</a> · <a href="#addons">אביזרים</a></p>
+          <a class="arch" href="category.html?cat=plants" tabindex="-1" aria-hidden="true"><img src="assets/cat/plants.webp" alt=""></a>
+          <a class="cat-t" href="category.html?cat=plants">צמחים וכלים <i>←</i></a>
+          <p class="subs"><a href="category.html?cat=plants&amp;sub=עציצים">עציצים</a> · <a href="category.html?cat=plants&amp;sub=כלים ואגרטלים">כלים</a> · <a href="category.html?cat=plants&amp;sub=תערובות אדמה">אדמה</a></p>
         </div>
         <div class="cat">
-          <a class="arch" href="#addons" tabindex="-1" aria-hidden="true"><img src="assets/cat/gifts-main.webp" alt=""></a>
-          <a class="cat-t" href="#addons">מתנות <i>←</i></a>
-          <p class="subs"><a href="#addons">חבילות שי</a> · <a href="#card">כרטיסי ברכה</a></p>
+          <a class="arch" href="category.html?cat=gifts" tabindex="-1" aria-hidden="true"><img src="assets/cat/gifts-main.webp" alt=""></a>
+          <a class="cat-t" href="category.html?cat=gifts">מתנות <i>←</i></a>
+          <p class="subs"><a href="category.html?cat=gifts&amp;sub=מארזי שי">חבילות שי</a> · <a href="category.html?cat=gifts&amp;sub=כרטיסי ברכה">כרטיסי ברכה</a></p>
         </div>
         <div class="cat">
-          <a class="arch" href="#addons" tabindex="-1" aria-hidden="true"><img src="assets/cat/wine-sweets.webp" alt=""></a>
-          <a class="cat-t" href="#addons">יין &amp; מתוקים <i>←</i></a>
-          <p class="subs"><a href="#addons">יין</a> · <a href="#addons">שוקולד ומתוקים</a></p>
+          <a class="arch" href="category.html?cat=wine" tabindex="-1" aria-hidden="true"><img src="assets/cat/wine-sweets.webp" alt=""></a>
+          <a class="cat-t" href="category.html?cat=wine">יין &amp; מתוקים <i>←</i></a>
+          <p class="subs"><a href="category.html?cat=wine&amp;sub=יין">יין</a> · <a href="category.html?cat=wine&amp;sub=שוקולד ומתוקים">שוקולד ומתוקים</a></p>
         </div>
         <div class="cat">
-          <a class="arch" href="#events" tabindex="-1" aria-hidden="true"><img src="assets/cat/events-main.webp" alt=""></a>
-          <a class="cat-t" href="#events">אירועים <i>←</i></a>
-          <p class="subs"><a href="#events">זרי כלה</a> · <a href="#events">ימי הולדת</a></p>
+          <a class="arch" href="category.html?cat=events" tabindex="-1" aria-hidden="true"><img src="assets/cat/events-main.webp" alt=""></a>
+          <a class="cat-t" href="category.html?cat=events">אירועים <i>←</i></a>
+          <p class="subs"><a href="category.html?cat=events&amp;sub=זרים לראש">זרים לראש</a> · <a href="category.html?cat=events&amp;sub=זרי כלה">זרי כלה</a> · <a href="category.html?cat=events&amp;sub=חגים">חגים</a><br><b>הזמנה 24 שעות מראש</b></p>
         </div>
       </div>
     </nav>
@@ -583,7 +591,7 @@ h1,h2,h3{text-wrap:balance}
 <section class="sameday" aria-label="משלוח עוד היום">
   <div class="wrap sd">
     <div class="clock" id="clock" aria-hidden="true"><span>00</span><i>:</i><span>00</span><i>:</i><span>00</span></div>
-    <p id="sdText">משלוח עוד היום בהזמנה עד 14:00<small>הזמנות עד 14:00 יוצאות לשליח באותו יום · משלוחים עד 8 ק״מ מהחנות ברמלה</small></p>
+    <p id="sdText">משלוח עוד היום בהזמנה עד 18:30<small>הזמנות עד 18:30 יוצאות לשליח באותו יום · משלוחים עד 8 ק״מ מהחנות ברמלה</small></p>
     <form class="city" id="cityForm">
       <label class="sr" for="cityIn">עיר למשלוח</label>
       <input id="cityIn" list="cities" placeholder="לאן שולחים? הקלידו עיר" autocomplete="address-level2">
@@ -611,7 +619,7 @@ h1,h2,h3{text-wrap:balance}
       <div class="prem-copy">
         <span class="prem-tag">זרי פרימיום · בהזמנה 24 שעות מראש</span>
         <h2 id="premT">זר שמתוכנן<br><em>במיוחד</em> בשבילך.</h2>
-        <p>אדמוניות (פיונים), ורדי גן ופרחים נדירים שאנחנו מזמינים מהמגדלים<br>במיוחד להזמנה שלך, ומסדרים ביד יום לפני המשלוח.</p>
+        <p>כל זר נבנה מהפרחים היפים ביותר של העונה: ורדים, ליזיאנטוס, אלסטרומריה, שושן וחרציות, ובעונתם גם פיונים, טוליפים וקאלות. לנגיעה יוקרתית במיוחד, מוסיפים הורטנזיה ואנטוריום.</p>
         <a class="btn btn-copper" href="https://wa.me/972533612024?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%96%D7%A8%20%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D" target="_blank" rel="noopener">להזמנת זר פרימיום <span class="ar">←</span></a>
       </div>
     </div>
@@ -678,10 +686,10 @@ h1,h2,h3{text-wrap:balance}
     <h2 class="best-t" id="budT" data-r>זר לפי תקציב</h2>
     <p class="best-sub" data-r>בוחרים סכום, ואנחנו דואגים שהזר ייראה כמו הרבה יותר.</p>
     <div class="bud" data-r>
-      <a class="bd" href="#shop"><img src="assets/products/p18.webp" alt="זר עד ₪150" loading="lazy"><div class="bt"><h3>עד ₪150</h3><span>מחווה קטנה ומשמחת <b>←</b></span></div></a>
-      <a class="bd" href="#shop"><img src="assets/products/p20.webp" alt="זר ב-₪200 עד ₪250" loading="lazy"><div class="bt"><h3><bdi dir="ltr">₪200–250</bdi></h3><span>הזרים האהובים שלנו <b>←</b></span></div></a>
-      <a class="bd" href="#shop"><img src="assets/products/p4.webp" alt="זר ב-₪300 עד ₪350" loading="lazy"><div class="bt"><h3><bdi dir="ltr">₪300–350</bdi></h3><span>זר שעושה רושם <b>←</b></span></div></a>
-      <a class="bd" href="#premium"><img src="assets/premium.webp" alt="זר פרימיום" loading="lazy"><div class="bt"><h3>פרימיום</h3><span>הזמנה 24 שעות מראש <b>←</b></span></div></a>
+      <a class="bd" href="category.html?cat=flowers&max=150"><img src="assets/products/p18.webp" alt="זר עד ₪150" loading="lazy"><div class="bt"><h3>עד ₪150</h3><span>מחווה קטנה ומשמחת <b>←</b></span></div></a>
+      <a class="bd" href="category.html?cat=flowers&min=200&max=250"><img src="assets/products/p20.webp" alt="זר ב-₪200 עד ₪250" loading="lazy"><div class="bt"><h3><bdi dir="ltr">₪200–250</bdi></h3><span>הזרים האהובים שלנו <b>←</b></span></div></a>
+      <a class="bd" href="category.html?cat=flowers&min=300&max=350"><img src="assets/products/p4.webp" alt="זר ב-₪300 עד ₪350" loading="lazy"><div class="bt"><h3><bdi dir="ltr">₪300–350</bdi></h3><span>זר שעושה רושם <b>←</b></span></div></a>
+      <a class="bd" href="category.html?cat=flowers&sub=%D7%96%D7%A8%D7%99%20%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D"><img src="assets/premium.webp" alt="זר פרימיום" loading="lazy"><div class="bt"><h3>פרימיום</h3><span>הזמנה 24 שעות מראש <b>←</b></span></div></a>
     </div>
   </div>
 </section>
@@ -694,7 +702,7 @@ h1,h2,h3{text-wrap:balance}
       <div class="track" aria-hidden="true"><svg viewBox="0 0 1000 64" preserveAspectRatio="none"><path class="stem" pathLength="1" d="M1000 32C930 6 860 6 790 30S640 60 560 34 420 4 340 28 190 60 110 34 30 14 0 32"/></svg></div>
       <div class="step" data-r><div class="ic"><i class="sl up"></i><svg class="lg-leaf" viewBox="78 70 240 252" aria-hidden="true"><path d="M303.552,74.851c-.007-.022-.275-.043-.297-.046-.293-.045-.586-.088-.88-.13-.479-.069-.957-.135-1.437-.2-.655-.088-1.311-.174-1.967-.256-.823-.104-1.647-.203-2.471-.299-.982-.114-1.965-.223-2.949-.328-1.133-.12-2.266-.234-3.4-.343-1.275-.122-2.55-.236-3.826-.344-1.408-.119-2.816-.229-4.225-.331-1.532-.111-3.064-.213-4.598-.305-1.647-.099-3.296-.187-4.944-.265-1.754-.082-3.509-.153-5.265-.211-1.853-.061-3.706-.109-5.559-.143-1.942-.036-3.884-.056-5.827-.062-2.023-.006-4.046.005-6.068.034-2.095.029-4.19.076-6.284.143-2.158.068-4.316.156-6.473.265-2.213.112-4.425.245-6.636.402-2.259.16-4.517.344-6.772.552-2.297.212-4.591.451-6.883.716-2.326.269-4.648.567-6.967.894-1.17.165-2.339.338-3.507.518-2.299.355-4.593.726-6.877,1.167-1.119.216-2.236.434-3.354.654-1.854.365-3.703.751-5.547,1.16s-3.698.844-5.539,1.302-3.685.942-5.517,1.451-3.663,1.044-5.483,1.606-3.633,1.151-5.436,1.768-3.595,1.262-5.377,1.937-3.548,1.378-5.304,2.113-3.493,1.498-5.219,2.295-3.43,1.623-5.121,2.484-3.358,1.753-5.01,2.68-3.278,1.887-4.886,2.883-3.19,2.025-4.75,3.092-3.094,2.169-4.6,3.308-2.989,2.317-4.438,3.53-2.875,2.47-4.264,3.76-2.754,2.628-4.076,3.996c-1.191,1.232-2.349,2.494-3.479,3.782-6.953,7.947-12.622,16.967-17.074,26.531-4.483,9.632-7.747,19.803-10.064,30.162-.956,4.275-1.919,8.673-2.625,13.044-.714,4.421-.952,8.846-1.34,13.298-.263,3.015-.466,6.035-.614,9.058-.571,11.672-.329,23.379.524,35.031.755,10.305,1.99,20.574,3.637,30.774,1.267,7.847,2.777,15.657,4.545,23.407.989,4.332,2.048,8.651,3.249,12.93.147.525.295,1.051.452,1.573,0,0,123.185,19.72,184.43-37.921,5.386-5.269,11.535-13.468,16.656-20.157,44.022-69.019,9.731-182.961,9.731-182.962Z"/></svg><svg viewBox="0 0 40 40"><path d="M20 36V18M20 18c-6 0-9-5-8-11 3 2 5 3 8 1 3 2 5 1 8-1 1 6-2 11-8 11zM20 28c-4-3-8-3-11-1 4 2 8 2 11 1z"/></svg></div><h3>בוחרים זר</h3><p>מגודל S, M או L, או זר הפתעה של הפלוריסטית.</p></div>
       <div class="step" data-r="2"><div class="ic"><i class="sl dn"></i><i class="sl up"></i><svg class="lg-leaf" viewBox="78 70 240 252" aria-hidden="true"><path d="M303.552,74.851c-.007-.022-.275-.043-.297-.046-.293-.045-.586-.088-.88-.13-.479-.069-.957-.135-1.437-.2-.655-.088-1.311-.174-1.967-.256-.823-.104-1.647-.203-2.471-.299-.982-.114-1.965-.223-2.949-.328-1.133-.12-2.266-.234-3.4-.343-1.275-.122-2.55-.236-3.826-.344-1.408-.119-2.816-.229-4.225-.331-1.532-.111-3.064-.213-4.598-.305-1.647-.099-3.296-.187-4.944-.265-1.754-.082-3.509-.153-5.265-.211-1.853-.061-3.706-.109-5.559-.143-1.942-.036-3.884-.056-5.827-.062-2.023-.006-4.046.005-6.068.034-2.095.029-4.19.076-6.284.143-2.158.068-4.316.156-6.473.265-2.213.112-4.425.245-6.636.402-2.259.16-4.517.344-6.772.552-2.297.212-4.591.451-6.883.716-2.326.269-4.648.567-6.967.894-1.17.165-2.339.338-3.507.518-2.299.355-4.593.726-6.877,1.167-1.119.216-2.236.434-3.354.654-1.854.365-3.703.751-5.547,1.16s-3.698.844-5.539,1.302-3.685.942-5.517,1.451-3.663,1.044-5.483,1.606-3.633,1.151-5.436,1.768-3.595,1.262-5.377,1.937-3.548,1.378-5.304,2.113-3.493,1.498-5.219,2.295-3.43,1.623-5.121,2.484-3.358,1.753-5.01,2.68-3.278,1.887-4.886,2.883-3.19,2.025-4.75,3.092-3.094,2.169-4.6,3.308-2.989,2.317-4.438,3.53-2.875,2.47-4.264,3.76-2.754,2.628-4.076,3.996c-1.191,1.232-2.349,2.494-3.479,3.782-6.953,7.947-12.622,16.967-17.074,26.531-4.483,9.632-7.747,19.803-10.064,30.162-.956,4.275-1.919,8.673-2.625,13.044-.714,4.421-.952,8.846-1.34,13.298-.263,3.015-.466,6.035-.614,9.058-.571,11.672-.329,23.379.524,35.031.755,10.305,1.99,20.574,3.637,30.774,1.267,7.847,2.777,15.657,4.545,23.407.989,4.332,2.048,8.651,3.249,12.93.147.525.295,1.051.452,1.573,0,0,123.185,19.72,184.43-37.921,5.386-5.269,11.535-13.468,16.656-20.157,44.022-69.019,9.731-182.961,9.731-182.962Z"/></svg><svg viewBox="0 0 40 40"><rect x="7" y="10" width="26" height="20" rx="2"/><path d="m7 12 13 9 13-9"/></svg></div><h3>כותבים ברכה</h3><p>כרטיס ברכה עלינו. אפשר להוסיף שוקולד, יין או אגרטל.</p></div>
-      <div class="step" data-r="3"><div class="ic"><i class="sl dn"></i><svg class="lg-leaf" viewBox="78 70 240 252" aria-hidden="true"><path d="M303.552,74.851c-.007-.022-.275-.043-.297-.046-.293-.045-.586-.088-.88-.13-.479-.069-.957-.135-1.437-.2-.655-.088-1.311-.174-1.967-.256-.823-.104-1.647-.203-2.471-.299-.982-.114-1.965-.223-2.949-.328-1.133-.12-2.266-.234-3.4-.343-1.275-.122-2.55-.236-3.826-.344-1.408-.119-2.816-.229-4.225-.331-1.532-.111-3.064-.213-4.598-.305-1.647-.099-3.296-.187-4.944-.265-1.754-.082-3.509-.153-5.265-.211-1.853-.061-3.706-.109-5.559-.143-1.942-.036-3.884-.056-5.827-.062-2.023-.006-4.046.005-6.068.034-2.095.029-4.19.076-6.284.143-2.158.068-4.316.156-6.473.265-2.213.112-4.425.245-6.636.402-2.259.16-4.517.344-6.772.552-2.297.212-4.591.451-6.883.716-2.326.269-4.648.567-6.967.894-1.17.165-2.339.338-3.507.518-2.299.355-4.593.726-6.877,1.167-1.119.216-2.236.434-3.354.654-1.854.365-3.703.751-5.547,1.16s-3.698.844-5.539,1.302-3.685.942-5.517,1.451-3.663,1.044-5.483,1.606-3.633,1.151-5.436,1.768-3.595,1.262-5.377,1.937-3.548,1.378-5.304,2.113-3.493,1.498-5.219,2.295-3.43,1.623-5.121,2.484-3.358,1.753-5.01,2.68-3.278,1.887-4.886,2.883-3.19,2.025-4.75,3.092-3.094,2.169-4.6,3.308-2.989,2.317-4.438,3.53-2.875,2.47-4.264,3.76-2.754,2.628-4.076,3.996c-1.191,1.232-2.349,2.494-3.479,3.782-6.953,7.947-12.622,16.967-17.074,26.531-4.483,9.632-7.747,19.803-10.064,30.162-.956,4.275-1.919,8.673-2.625,13.044-.714,4.421-.952,8.846-1.34,13.298-.263,3.015-.466,6.035-.614,9.058-.571,11.672-.329,23.379.524,35.031.755,10.305,1.99,20.574,3.637,30.774,1.267,7.847,2.777,15.657,4.545,23.407.989,4.332,2.048,8.651,3.249,12.93.147.525.295,1.051.452,1.573,0,0,123.185,19.72,184.43-37.921,5.386-5.269,11.535-13.468,16.656-20.157,44.022-69.019,9.731-182.961,9.731-182.962Z"/></svg><svg viewBox="0 0 40 40"><path d="M4 26V12h18v14M22 17h7l5 5v4h-30"/><circle cx="11" cy="28" r="3"/><circle cx="28" cy="28" r="3"/></svg></div><h3>אנחנו מביאים</h3><p>עוד היום בהזמנה עד 14:00, עם עדכון בוואטסאפ כשהזר נמסר.</p></div>
+      <div class="step" data-r="3"><div class="ic"><i class="sl dn"></i><svg class="lg-leaf" viewBox="78 70 240 252" aria-hidden="true"><path d="M303.552,74.851c-.007-.022-.275-.043-.297-.046-.293-.045-.586-.088-.88-.13-.479-.069-.957-.135-1.437-.2-.655-.088-1.311-.174-1.967-.256-.823-.104-1.647-.203-2.471-.299-.982-.114-1.965-.223-2.949-.328-1.133-.12-2.266-.234-3.4-.343-1.275-.122-2.55-.236-3.826-.344-1.408-.119-2.816-.229-4.225-.331-1.532-.111-3.064-.213-4.598-.305-1.647-.099-3.296-.187-4.944-.265-1.754-.082-3.509-.153-5.265-.211-1.853-.061-3.706-.109-5.559-.143-1.942-.036-3.884-.056-5.827-.062-2.023-.006-4.046.005-6.068.034-2.095.029-4.19.076-6.284.143-2.158.068-4.316.156-6.473.265-2.213.112-4.425.245-6.636.402-2.259.16-4.517.344-6.772.552-2.297.212-4.591.451-6.883.716-2.326.269-4.648.567-6.967.894-1.17.165-2.339.338-3.507.518-2.299.355-4.593.726-6.877,1.167-1.119.216-2.236.434-3.354.654-1.854.365-3.703.751-5.547,1.16s-3.698.844-5.539,1.302-3.685.942-5.517,1.451-3.663,1.044-5.483,1.606-3.633,1.151-5.436,1.768-3.595,1.262-5.377,1.937-3.548,1.378-5.304,2.113-3.493,1.498-5.219,2.295-3.43,1.623-5.121,2.484-3.358,1.753-5.01,2.68-3.278,1.887-4.886,2.883-3.19,2.025-4.75,3.092-3.094,2.169-4.6,3.308-2.989,2.317-4.438,3.53-2.875,2.47-4.264,3.76-2.754,2.628-4.076,3.996c-1.191,1.232-2.349,2.494-3.479,3.782-6.953,7.947-12.622,16.967-17.074,26.531-4.483,9.632-7.747,19.803-10.064,30.162-.956,4.275-1.919,8.673-2.625,13.044-.714,4.421-.952,8.846-1.34,13.298-.263,3.015-.466,6.035-.614,9.058-.571,11.672-.329,23.379.524,35.031.755,10.305,1.99,20.574,3.637,30.774,1.267,7.847,2.777,15.657,4.545,23.407.989,4.332,2.048,8.651,3.249,12.93.147.525.295,1.051.452,1.573,0,0,123.185,19.72,184.43-37.921,5.386-5.269,11.535-13.468,16.656-20.157,44.022-69.019,9.731-182.961,9.731-182.962Z"/></svg><svg viewBox="0 0 40 40"><path d="M4 26V12h18v14M22 17h7l5 5v4h-30"/><circle cx="11" cy="28" r="3"/><circle cx="28" cy="28" r="3"/></svg></div><h3>אנחנו מביאים</h3><p>עוד היום בהזמנה עד 18:30, עם עדכון בוואטסאפ כשהזר נמסר.</p></div>
     </div>
   </div>
 </section>
@@ -710,9 +718,9 @@ h1,h2,h3{text-wrap:balance}
       </div>
       <ul class="biz-list">
         <li><h3>מנוי פרחים שבועי</h3><p>סידור לקבלה, לדלפק ולחדרי הישיבות, מתחלף ביום קבוע לפי העונה והחגים.</p></li>
-        <li><h3>מתנות לעובדים וללקוחות</h3><p>ימי הולדת, עובד חדש, ותק, החלמה וחגים. אנחנו זוכרים, אתם רק מאשרים.</p></li>
-        <li><h3>כנסים ואירועי חברה</h3><p>סידורי במה, שולחנות פאנל, מרכזי שולחן ואגרטלים לאירוע.</p></li>
-        <li><h3>מחיר קבוע וחשבונית</h3><p>תמחור מיוחד ללקוחות קבועים, חשבון חודשי ואיש קשר אחד שמכיר אתכם.</p></li>
+        <li><h3>מתנות לעובדים וללקוחות</h3><p>ימי הולדת, עובד חדש, ותק, החלמה וחגים. הכל לפי הזמנה, בכמות ובתקציב שמתאימים לכם.</p></li>
+        <li><h3>כנסים ואירועי חברה</h3><p>מרכזי שולחן, זרים ואגרטלים לאירוע, בהתאמה לצבעים של החברה.</p></li>
+        <li class="punch"><h3>כרטיסיית זרים</h3><p>רוכשים 9 זרים באותו מסלול, ₪100, ₪150 או ₪200, והעשירי במתנה. ניקוב לפי המסלול שמתחת לסכום: קנייה ב-₪250 נספרת במסלול ₪200.</p><span class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span></li>
       </ul>
     </div>
   </div>
@@ -769,11 +777,11 @@ h1,h2,h3{text-wrap:balance}
   <div class="wrap">
     <div class="ft">
       <div><img src="assets/logo-powder.svg" alt="Juli's Flowers & More"><p>זרים, צמחים ומתנות קטנות<br>שעושות יום טוב יותר.</p></div>
-      <div><h4>חנות</h4><ul><li><a href="#shop">זרים</a></li><li><a href="#shop">באנצ'ים</a></li><li><a href="#shop">סידורי שולחן</a></li><li><a href="#shop">עציצים</a></li><li><a href="#premium">זרי פרימיום</a></li></ul></div>
+      <div><h4>חנות</h4><ul><li><a href="#shop">זרים</a></li><li><a href="#shop">באנצ'ים</a></li><li><a href="#shop">סידורי פרחים</a></li><li><a href="#shop">עציצים</a></li><li><a href="#premium">זרי פרימיום</a></li></ul></div>
       <div><h4>מתנות</h4><ul><li><a href="#addons">חבילות שי</a></li><li><a href="#addons">כרטיסי ברכה</a></li><li><a href="#addons">שוקולד ומתוקים</a></li><li><a href="#addons">יין</a></li><li><a href="#addons">כלים ואביזרים</a></li></ul></div>
       <div><h4>שירות</h4><ul><li><a href="#">משלוחים ואזורי חלוקה</a></li><li><a href="#events">אירועים</a></li><li><a href="#">שאלות נפוצות</a></li><li><a href="#">תקנון ומדיניות פרטיות</a></li><li><a href="#">הצהרת נגישות</a></li></ul></div>
     </div>
-    <div class="legal"><span>© 2026 Juli's Flowers &amp; More</span><span>תשלום מאובטח · ביט · אפל פיי · כרטיסי אשראי</span><span class="credit">עיצוב ובנייה <img src="assets/credit-logo.svg" alt="קרן ארליכמן" loading="lazy"></span></div>
+    <div class="legal"><span>© 2026 Juli's Flowers &amp; More</span><span>תשלום מאובטח · כרטיסי אשראי · ביט · אפל פיי · PayPal</span><span class="credit">עיצוב ובנייה <img src="assets/credit-logo.svg" alt="קרן ארליכמן" loading="lazy"></span></div>
   </div>
 </footer>
 
@@ -789,11 +797,11 @@ h1,h2,h3{text-wrap:balance}
 <aside class="menu" id="menu" role="dialog" aria-modal="true" aria-label="תפריט" aria-hidden="true">
   <div class="mh"><img src="assets/logo-petrol.svg" alt="Juli's Flowers & More"><button class="ico" id="closeMenu" aria-label="סגירת התפריט"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
   <nav aria-label="ניווט ראשי">
-    <div class="mg"><a href="#shop">פרחים</a><p><a href="#shop">זרים S · M · L</a><a href="#shop">באנצ'ים</a><a href="#shop">סידורי שולחן</a><a href="#premium">זרי פרימיום</a></p></div>
-    <div class="mg"><a href="#shop">צמחים וכלים</a><p><a href="#shop">עציצים</a><a href="#addons">כלים</a><a href="#addons">אביזרים</a></p></div>
-    <div class="mg"><a href="#addons">מתנות</a><p><a href="#addons">חבילות שי</a><a href="#card">כרטיסי ברכה</a></p></div>
-    <div class="mg"><a href="#addons">יין &amp; מתוקים</a><p><a href="#addons">יין</a><a href="#addons">שוקולד ומתוקים</a></p></div>
-    <div class="mg"><a href="#events">אירועים</a><p><a href="#events">זרי כלה</a><a href="#events">ימי הולדת</a></p></div>
+    <div class="mg"><a href="category.html?cat=flowers">פרחים</a><p><a href="category.html?cat=flowers&amp;sub=זרים">זרים S · M · L</a><a href="category.html?cat=flowers&amp;sub=באנצ’ים">באנצ'ים</a><a href="category.html?cat=flowers&amp;sub=סידורי פרחים">סידורי פרחים</a><a href="category.html?cat=flowers&amp;sub=זרי פרימיום">זרי פרימיום</a></p></div>
+    <div class="mg"><a href="category.html?cat=plants">צמחים וכלים</a><p><a href="category.html?cat=plants&amp;sub=עציצים">עציצים</a><a href="category.html?cat=plants&amp;sub=כלים ואגרטלים">כלים ואגרטלים</a><a href="category.html?cat=plants&amp;sub=תערובות אדמה">אדמה</a></p></div>
+    <div class="mg"><a href="category.html?cat=gifts">מתנות</a><p><a href="category.html?cat=gifts&amp;sub=מארזי שי">מארזי שי</a><a href="category.html?cat=gifts&amp;sub=מארזים ליולדת">מארזים ליולדת</a><a href="category.html?cat=gifts&amp;sub=דובים ובלונים">דובים ובלונים</a><a href="category.html?cat=gifts&amp;sub=כרטיסי ברכה">כרטיסי ברכה</a></p></div>
+    <div class="mg"><a href="category.html?cat=wine">יין &amp; מתוקים</a><p><a href="category.html?cat=wine&amp;sub=יין">יין</a><a href="category.html?cat=wine&amp;sub=שוקולד ומתוקים">שוקולד ומתוקים</a></p></div>
+    <div class="mg"><a href="category.html?cat=events">אירועים</a><p><a href="category.html?cat=events&amp;sub=זרי כלה">זרי כלה</a><a href="category.html?cat=events&amp;sub=זרים לראש">זרים לראש</a><a href="category.html?cat=events&amp;sub=חגים">חגים</a></p></div>
   </nav>
 
   <a class="btn btn-solid" href="#shop">להזמנת זר <span class="ar">←</span></a>
@@ -805,9 +813,9 @@ h1,h2,h3{text-wrap:balance}
   <div class="dr-hd"><h2 id="cartT">הסל שלך</h2><button class="ico" id="closeCart" aria-label="סגירת הסל"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
   <div class="ship" id="ship"></div>
   <div class="items" id="items"></div>
-  <div class="upsell" id="upsell"><img src="assets/products/p36.webp" alt=""><span>להוסיף כרטיס ברכה עם הברכה שלכם? <b>₪5</b></span><button data-add="w36">הוספה</button></div>
+  <div class="upsell" id="upsell"><img src="assets/products/sku/10-15-06-01.webp" alt=""><span>להוסיף כרטיס ברכה עם הברכה שלכם? <b>₪5</b></span><button data-add="card-love">הוספה</button></div>
   <div class="noterow" id="noteRow"></div>
-  <div class="dr-ft"><div class="sum"><span>סה״כ</span><span id="total">₪0</span></div><button class="btn btn-solid" id="checkout">להמשך הזמנה <span class="ar">←</span></button><p>בשלב הבא: כתובת, תאריך משלוח וכרטיס ברכה</p></div>
+  <div class="dr-ft"><div class="sum"><span>סה״כ</span><span id="total">₪0</span></div><button class="btn btn-solid" id="checkout">להמשך הזמנה <span class="ar">←</span></button><p>בשלב הבא: כתובת, תאריך משלוח ותשלום. אשראי, ביט, אפל פיי או PayPal, גם למזמינים מחו״ל</p></div>
 </aside>
 <div class="toast" id="toast" role="status"></div>
 
@@ -817,20 +825,20 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const nis=n=>'₪'+n.toLocaleString('he-IL');
 
 /* marquee */
-const msgs=['משלוח עוד היום בהזמנה עד 14:00','כרטיס ברכה אישי מתנה','משלוח חינם מעל ₪250','פרחים טריים מהמגדל כל בוקר','זרי פרימיום בהזמנה מראש'];
+const msgs=['משלוח עוד היום בהזמנה עד 18:30','כרטיס ברכה אישי מתנה','משלוחים לרמלה, לוד והסביבה','פרחים טריים מהמגדל כל בוקר','זרי פרימיום בהזמנה מראש'];
 $('#marq').innerHTML=[...msgs,...msgs,...msgs,...msgs].map(m=>`<span>${m}</span>`).join('');
 
 /* products: bestsellers (Figma "המובילים שלנו") */
 const byId=id=>P.find(x=>x.id===id);
-const priceLabel=p=>(p.variants?'החל מ-':'')+nis(p.price);
+const priceLabel=p=>(p.variants||p.from?'החל מ-':'')+nis(p.price);
 const plus='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
 const grid=$('#grid');
 const card=p=>`<article class="pc" data-id="${p.id}" data-r>
     <div class="pc-img">
-      <img src="${p.img}" alt="${p.name}" loading="lazy">
+      <a href="product.html?id=${p.id}" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="${p.name}" loading="lazy"></a>
       <button class="pc-add" data-add="${p.id}" aria-label="הוספה לסל: ${p.name}"><span>הוספה לסל</span>${plus}</button>
     </div>
-    <h3>${p.name}</h3>
+    <h3><a href="product.html?id=${p.id}">${p.name}</a></h3>${p.tag?`<p class="pc-tag">${p.tag}</p>`:''}
     <p class="pc-price">${priceLabel(p)}</p>
   </article>`;
 grid.innerHTML=BEST.map(byId).map(card).join('');
@@ -859,8 +867,7 @@ function render(){
   const n=cart.reduce((s,c)=>s+c.q,0),t=cart.reduce((s,c)=>s+c.q*c.price,0);
   $('#badge').textContent=n;$('#badge').classList.toggle('on',n>0);$('#mCount').textContent=n;
   $('#total').textContent=nis(t);
-  const left=250-t;
-  $('#ship').innerHTML=(left>0?`עוד <b>${nis(left)}</b> ומשלוח עלינו`:'<b>יש לך משלוח חינם ✦</b>')+`<div class="bar"><i style="width:${Math.min(100,t/250*100)}%"></i></div>`;
+  $('#ship').innerHTML=`דמי משלוח לפי העיר, החל מ-<b>${nis(SHIP_MIN)}</b>. בוחרים כתובת בשלב הבא`;
   const note=getNote(),nr=$('#noteRow');nr.classList.toggle('on',!!note&&cart.length>0);
   nr.innerHTML=note?`✦ הברכה שלך: „${esc(note)}”<a href="#card" data-close>עריכה</a>`:'';
   const hasB=cart.some(c=>(find(c.id)||{}).cat==='flowers');if(hasB)nr.classList.remove('on');
@@ -869,7 +876,7 @@ function render(){
     <img src="${p.img}" alt="">
     <div><h4>${p.name}</h4><small>${c.size||p.desc}</small><br>
     <div class="qty"><button data-q="-1" data-k="${c.key}" aria-label="הפחתה">−</button><span>${c.q}</span><button data-q="1" data-k="${c.key}" aria-label="הוספה">+</button></div></div>
-    <div class="pr">${nis(c.price*c.q)}</div></div>`}).join('')+(hasB?`<div class="item free"><img src="assets/products/p36.webp" alt=""><div><h4>כרטיס ברכה</h4><small>${note?'„'+esc(note)+'”':'הברכה שלכם, בכתב יד'}</small><br><a href="#card" data-close>${note?'עריכת הברכה':'לכתיבת ברכה'}</a></div><div class="pr">חינם</div></div>`:''):'<div class="empty">הסל עדיין ריק.<br>בואו נמצא לכם זר יפה.</div>';
+    <div class="pr">${nis(c.price*c.q)}</div></div>`}).join('')+(hasB?`<div class="item free"><img src="assets/products/sku/10-15-06-01.webp" alt=""><div><h4>כרטיס ברכה</h4><small>${note?'„'+esc(note)+'”':'הברכה שלכם, בכתב יד'}</small><br><a href="#card" data-close>${note?'עריכת הברכה':'לכתיבת ברכה'}</a></div><div class="pr">חינם</div></div>`:''):'<div class="empty">הסל עדיין ריק.<br>בואו נמצא לכם זר יפה.</div>';
 }
 $('#items').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;
   const c=cart.find(x=>x.key===b.dataset.k);c.q+=+b.dataset.q;if(c.q<1)cart=cart.filter(x=>x!==c);save();render()});
@@ -904,18 +911,18 @@ $('[data-surprise]').onclick=()=>filter('bouquet');
 
 /* same-day countdown */
 function tick(){
-  const now=new Date(),cut=new Date(now);cut.setHours(14,0,0,0);
-  const fri=now.getDay()===5,sat=now.getDay()===6;if(fri)cut.setHours(12);
+  const now=new Date(),cut=new Date(now);cut.setHours(18,30,0,0);
+  const fri=now.getDay()===5,sat=now.getDay()===6;if(fri)cut.setHours(13,0,0,0);
   const ok=!sat&&now<cut;let d=ok?cut-now:0;
   const h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);
   const sp=$$('#clock span');[h,m,s].forEach((v,i)=>sp[i].textContent=String(v).padStart(2,'0'));
-  $('#sdText').innerHTML=ok?`נשאר עוד ${h?h+' שעות ו-':''}${m} דקות להזמנה במשלוח היום<small>הזמנות עד ${fri?'12:00 בשישי':'14:00'} יוצאות לשליח באותו יום</small>`:`המשלוחים של היום כבר יצאו. הזמינו עכשיו למחר בבוקר<small>אפשר לבחור תאריך ושעה בשלב המשלוח</small>`;
+  $('#sdText').innerHTML=ok?`נשאר עוד ${h?h+' שעות ו-':''}${m} דקות להזמנה במשלוח היום<small>הזמנות עד ${fri?'13:00 בשישי':'18:30'} יוצאות לשליח באותו יום</small>`:`המשלוחים של היום כבר יצאו. הזמינו עכשיו למחר בבוקר<small>אפשר לבחור תאריך ושעה בשלב המשלוח</small>`;
 }
 tick();setInterval(tick,1000);
 $('#cities').innerHTML=ZONE.map(z=>`<option value="${z}">`).join('');
 const norm=s=>s.replace(/[״"'']/g,'').trim();
 $('#cityForm').onsubmit=e=>{e.preventDefault();const v=$('#cityIn').value.trim();if(!v)return;
-  $('#cityMsg').textContent=ZONE.some(z=>norm(v).includes(norm(z)))?`מעולה, ל${v} יש משלוח עוד היום ✦`:`כרגע אנחנו שולחים עד ${SHOP.radiusKm} ק״מ מהחנות ברמלה. אפשר לאסוף מהחנות או לשאול אותנו בוואטסאפ.`};
+  $('#cityMsg').textContent=(z=>z?`מעולה, ל${z} יש משלוח עוד היום · ${nis(SHIP[z].fee)}${SHIP[z].note?` (${SHIP[z].note})`:''} ✦`:null)(ZONE.find(z=>norm(v).includes(norm(z))))||`כרגע אנחנו שולחים עד ${SHOP.radiusKm} ק״מ מהחנות ברמלה. אפשר לאסוף מהחנות או לשאול אותנו בוואטסאפ.`};
 
 /* premium booking */
 
